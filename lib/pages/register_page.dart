@@ -171,7 +171,7 @@ class _RegisterPageState extends State<RegisterPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xffCFE9E4),
+      backgroundColor: Color(0xffF7FAFA),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: EdgeInsets.all(18),

@@ -32,7 +32,7 @@ class _SplashPageState extends State<SplashPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xffF7F9FC),
+      backgroundColor: Color(0xffF7FAFA),
       body: SafeArea(
         child: Center(
           child: Padding(

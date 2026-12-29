@@ -614,7 +614,7 @@ class _DashboardPageState extends State<DashboardPage> {
             child: Material(
               color: Colors.transparent,
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(20),
+                borderRadius: BorderRadius.circular(21),
               ),
               clipBehavior: Clip.antiAlias,
               child: ListTile(
